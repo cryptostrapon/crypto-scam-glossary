@@ -63,7 +63,7 @@ New vectors, corrections, and translations are welcome — see [CONTRIBUTING.md]
 
 This glossary is for education only. It is not financial, legal or investment advice. Company, wallet and product names appear only to show how scammers impersonate them. They do not imply wrongdoing by those companies.
 
-Found an error? Open a "Report an inaccuracy" issue or write to cryptostrapon@proton.me. Verified corrections are fixed as soon as we can.
+Found an error? Open a "Report an inaccuracy" issue or write to cryptostrapon@pm.me. Verified corrections are fixed as soon as we can.
 
 ## License
 
